@@ -1,0 +1,8 @@
+name: self-evolution
+version: 1.0.0
+description: "Self-Learning and Evolution mechanism. Allows the agent to memorize optimized task workflows and recall them to avoid repeating mistakes and improve efficiency."
+author: Luca Agent System
+kind: backend
+provides_tools:
+  - memorize_optimized_task
+  - recall_past_experience
